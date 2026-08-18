@@ -1,0 +1,6 @@
+.envnode_modules/
+.env
+
+
+
+/*se introduce las carpetas que git tiene que ignorar y no subir a git*/
