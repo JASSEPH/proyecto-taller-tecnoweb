@@ -12,7 +12,7 @@ const index = async (req, res) => {
 const show = async (req, res) => {
     try {
         const rol = await Rol.findById(req.params.id);
-        res.json(roles);
+        res.json(rol);
     } catch (error){
         res.status(500).json({ error: error.menssage});
     }
